@@ -861,5 +861,9 @@
       ],
       "conclusion": "L'évaluation clinique du Conditionneur BOTALAB Deserticola au Chili démontre une forte confiance réglementaire et une rétention de barrière efficace, comme en témoignent un Top-2-Box de 95,5 % pour la sécurité et 64 % des utilisateurs expérimentant une hydratation de 8 à 12 heures. Cependant, le NPS négatif (-7,0) signale une déconnexion entre l'excellence technique de la formulation et la compréhension du consommateur. Les points de friction principaux sont la perception du coût par utilisation parmi les tranches de revenus inférieures et l'articulation peu claire des bénéfices concernant des actifs brevetés spécifiques comme Chaga et Chlorella. Pour inverser cette tendance, RIMAN recommande une refonte stratégique des supports de communication pour lier explicitement la science des ingrédients aux résultats microclimatiques locaux (ex. Concepción vs Santiago). Améliorer la visibilité de la distribution et clarifier la proposition de valeur du parfum 'Atelier Floral' dans l'air sec sera crucial pour convertir le grand segment passif en promoteurs, favorisant finalement une croissance durable sur le marché dermo-cosmétique chilien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
